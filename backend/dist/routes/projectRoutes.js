@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const projectController_1 = require("../controllers/projectController");
+const auth_1 = require("../middleware/auth");
+const router = (0, express_1.Router)();
+router.get('/', auth_1.authenticateJWT, projectController_1.getProjects);
+router.post('/', auth_1.authenticateJWT, auth_1.checkAdmin, projectController_1.createProject);
+router.patch('/:id/status', auth_1.authenticateJWT, auth_1.checkAdmin, projectController_1.updateProjectStatus);
+exports.default = router;

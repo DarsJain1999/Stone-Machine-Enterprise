@@ -1,0 +1,20 @@
+{
+    "colors": {
+        "primary": "#ffd165",
+        "surface": "#0b1326",
+        "secondary": "#c3c7cb",
+        "error": "#ffb4ab",
+        "success": "#ffd165",
+        "background": "#0b1326"
+    },
+    "statusColors": {
+        "ENQUIRY": "#c3c7cb",
+        "QUOTED": "#c9d8f0",
+        "PROCESSING": "#ffd165",
+        "INSTALLING": "#eab308",
+        "COMPLETED": "#785a00",
+        "PAID": "#ffd165",
+        "PARTIAL": "#eab308",
+        "PENDING": "#ffb4ab"
+    }
+}
